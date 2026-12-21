@@ -2,7 +2,7 @@
 
 Senior front-end engineer focused on accessibility and performance. I build fast, accessible pages and emails for Lee and Wrangler, and I run The EPIC Storm, a Magic: The Gathering store and YouTube channel.
 
-Portfolio and resume: [bryantcook.com](https://bryantcook.com/)
+Portfolio & resume: [bryantcook.com](https://bryantcook.com/)
 
 ## Projects
 
